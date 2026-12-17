@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-16",
-  "nowcast": 3.78,
+  "date": "2026-12-17",
+  "nowcast": 3.77,
   "latest_actual": 3.73,
   "rmse_historical": 0.57,
   "mae_historical": 0.4,
   "top_features": [
     {
       "feature": "MICH",
-      "importance": 0.323599249124527
+      "importance": 0.33393236994743347
     },
     {
       "feature": "T5YIE",
-      "importance": 0.1764124035835266
+      "importance": 0.16290095448493958
     },
     {
       "feature": "CPI_lag1",
-      "importance": 0.14307162165641785
+      "importance": 0.14074645936489105
     },
     {
       "feature": "PAYEMS_mom",
-      "importance": 0.08533953875303268
+      "importance": 0.0852709487080574
     },
     {
       "feature": "AHETPI",
-      "importance": 0.05419980362057686
+      "importance": 0.05417211726307869
     }
   ],
   "data_available": {
